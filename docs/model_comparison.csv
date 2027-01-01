@@ -1,0 +1,5 @@
+Model,Best Params,CV Recall (Mean),CV ROC-AUC (Mean),Accuracy,Precision,Recall (Sensitivity),Specificity,F1-Score,ROC-AUC,TN,FP,FN,TP
+Logistic Regression,"{""model__C"": 0.1, ""model__class_weight"": ""balanced"", ""model__solver"": ""liblinear""}",0.9588,,0.9912,1.0,0.9762,1.0,0.988,0.9977,72,0,1,41
+Random Forest,"{""model__class_weight"": null, ""model__max_depth"": 6, ""model__max_features"": ""sqrt"", ""model__min_samples_split"": 2, ""model__n_estimators"": 100}",0.9471,0.9888,0.9737,1.0,0.9286,1.0,0.963,0.9954,72,0,3,39
+SVM,"{""model__C"": 10, ""model__class_weight"": null, ""model__gamma"": ""scale"", ""model__kernel"": ""rbf""}",0.9647,,0.9737,1.0,0.9286,1.0,0.963,0.9927,72,0,3,39
+Gradient Boosting,"{""model__learning_rate"": 0.1, ""model__max_depth"": 2, ""model__min_samples_leaf"": 1, ""model__n_estimators"": 200, ""model__subsample"": 1.0}",0.9588,0.9932,0.9649,1.0,0.9048,1.0,0.95,0.9934,72,0,4,38
